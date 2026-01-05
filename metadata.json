@@ -1,0 +1,8 @@
+{
+  "name": "Nexus Chat & POI Explorer",
+  "description": "A high-end messaging framework featuring grouped chat lists, integrated POI discovery, and AI-powered conversations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
